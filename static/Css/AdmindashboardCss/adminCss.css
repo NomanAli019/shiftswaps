@@ -1,0 +1,167 @@
+
+    .sidebar {
+      height: 100vh;
+      overflow-y: auto;
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 250px;
+      background: white !important;
+      color: black !important;
+      transition: transform 0.3s ease-in-out;
+    }
+    .sidebar a {
+      color: black !important;
+    }
+    /* Hide sidebar on small screens */
+    @media (max-width: 768px) {
+      .sidebar {
+        transform: translateX(-100%);
+      }
+    }
+    /* Show sidebar when toggled */
+    .sidebar.show {
+      transform: translateX(0);
+    }
+    .content {
+      background-color: #f4f2fc;
+      padding: 20px;
+      transition: margin-left 0.3s ease-in-out;
+      width: calc(100% - 250px); /* Adjust width dynamically */
+      margin-left: 250px; /* Align with sidebar width */
+  }
+  
+  @media (max-width: 768px) {
+      .content {
+          width: 100%;
+          margin-left: 0; /* No margin when sidebar is hidden */
+      }
+  }
+  
+    /* Toggle Button */
+    .sidebar-toggle {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      z-index: 1050;
+    }
+    .nav-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+    }
+
+
+.admin-dashnav-item{
+    padding-left: 20px;
+    padding-top: 22px;
+    padding-right: 20px;
+    padding-bottom: 22px;
+    border-radius: 15px;
+    
+}
+.navtitle-icon{
+    width: 180px;
+    padding-left: 15px;
+    padding-top: 20px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+}
+
+.active-adminhome{
+    background-color:rgb(91, 75, 119) ;
+    border-radius: 15px;
+    border:1px solid #3A21A0;
+}
+
+.list-unstyled {
+    padding-left: 0 !important; /* Remove unwanted padding */
+}
+
+
+.admin-sect1{
+  padding-top: 40px;
+}
+
+
+.adminhome-card {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-radius: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  background: #fff;
+}
+
+.adminhome-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.adminhome-card .text {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column; /* Makes the p tags stack vertically */
+}
+
+.adminhome-card .text strong {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.info-cardadminho {
+  position: relative;
+  background: white;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-cardadminho .iconadminho {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 24px;
+  color: #4b2cc3;
+}
+
+.text-contentadminho {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.text-contentadminho h1 {
+  font-size: 32px;
+  color: #4b2cc3;
+  margin: 0;
+}
+
+.text-contentadminho p {
+  font-size: 14px;
+  font-weight: bold;
+  color: #4b2cc3;
+  margin: 5px 0 0;
+}
+
+.chart-container {
+  width: 80%;
+  height: 400px;  /* Ensure height */
+  /* background-color: #f4f2fc; */
+  padding: 20px;
+  background: #f4f2fc;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

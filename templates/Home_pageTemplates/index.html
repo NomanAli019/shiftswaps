@@ -1,0 +1,746 @@
+{% include "Home_pageTemplates/header.html" %}
+
+<section class="gif-background-section">
+    <div class="container">
+    <div class="row g-3 d-flex align-items-center">
+        <div class="col-md-5 ">
+            <div>
+            <h1 class="HomeSect1Head1">Need Assistance Managing Your Overtime Costs?</h1>
+        </div>
+        <div>
+            <p class="homesect1col1p"> Solve Your overtime shift problems with </p>
+        </div>
+        <div>
+            <p class="homesect1col1p2" style="color:black"> 
+                We can help you match and trade your overtime shifts with other staffing agencies in your locality and significantly reduce the costs of your overtime schedule.
+             </p>
+        </div>
+        <div>
+            <button class="btn-sched-demo" onclick="window.location.href='{{ url_for('demo') }}'">
+                Schedule Demo
+            </button>
+            <a class="btn-sched-demo" href="{{ url_for('main_routes.inuser_home') }}">
+                Individual User 
+            </a>
+        </div>
+        </div>
+        <div class="col-md-1"></div>
+        <div class="col-md-6"  style="">
+            <img src="{{ url_for('static', filename='Images/HomeImages/Dashboard2.png') }}" class="homesect1img" />
+        </div>
+    </div>
+    </div>
+  </section>
+  
+<section class="key_feature_sec mt-5">
+    <div class="container">
+        <div class="row pt-5" style="">
+            <div class="col-md-5">
+                
+                <h2>Key Features</h2>
+                <p class="homesect2row3"> Simplicity is the key to our overtime matching operations</p>
+            </div>
+            <div class="col-md-4"></div>
+            <div class="col-md-3 align_dropdown">
+                    <div class="dropdown my_dropdown" style="width:300px">
+                      <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="font-size:25px">
+                        Type of Staffing Agency
+                      </button>
+                      <div class="dropdown-menu" style="font-size:25px" aria-labelledby="dropdownMenuButton">
+                        <a class="dropdown-item" >Health Care</a>
+                        <a class="dropdown-item" >Transportation</a>
+                        <a class="dropdown-item" >Retail</a>
+                        <a class="dropdown-item" >Hospitality</a>
+                        <a class="dropdown-item" >Manufacturing</a>
+                      </div>
+                    </div>
+            </div>
+        </div>
+        <div class="row pt-5" style="padding-bottom:40px">
+            <div class="col-md-5 ">
+                <div class="homesect3row4col1" style="background-color:#FAF9FF;border-left:3px solid #3A21A0">
+                    <div class="title-row">
+                        <img src="{{url_for('static', filename='Images/HomeImages/calender.png')}}" class="icon" />
+                        <p class="title-text m-0">Interchange Faster</p>
+                    </div>
+                    <p class="description">
+                        we match excess hours on open shifts with workers across all industries to improve profitability  
+                    </p>
+                </div>
+                <div class="homesect3row4col1 mt-3" >
+                    <div class="title-row">
+                        <img src="{{url_for('static', filename='Images/HomeImages/clock.png')}}" class="icon" />
+                        <p class="title-text m-0">Excellent Streamlining</p>
+                    </div>
+                    <p class="description">
+                        Excellent streamlining of open shifts management. ShiftSwap piggybacks off your imputed needs with any interface that shows you the marketplace for industry wide shift requirements in your locality. It removes every void and ensures adequate staffing is available and provided without you tipping the overtime mark.
+                    </p>
+                </div>
+                <div class="homesect3row4col1 mt-3">
+                    <div class="title-row">
+                        <img src="{{url_for('static', filename='Images/HomeImages/chat.png')}}" class="icon" />
+                        <p class="title-text m-0">Communicate Better</p>
+                    </div>
+                    <p class="description">
+                        Seamless, quick and easy connection with available, qualified staff for open shifts, ensuring that they are filled promptly and efficiently.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-6">
+                <div class="homesect2row4col2">
+                    <img src="{{url_for('static' , filename='Images/HomeImages/keyfeatureimg.png')}}"  class="homesect2row4col2img" />
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+  </section>
+<section class="subsect4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <div>
+                <h1>Shift Swaps</h1>
+                </div>
+                <div class="mt-5">
+                    <p class="description2">Discover a streamlined way to manage shift swaps, ensuring your team always has the best coverage.
+                        <br><br>Access better shifts in your local region, helping your agency grow by attracting top talent.
+                        <br><br>
+                        Reduce overtime costs by efficiently filling shifts with qualified professionals.
+                        <br><br>
+                        Empower your staff with the flexibility they need, leading to increased satisfaction and productivity. </p>
+                </div>
+            </div>
+            <div class="col-md-6 mt-5">
+            <img src="{{url_for ('static' , filename='Images/HomeImages/shiftswaping.png')}}"  class="shiftswapimg">
+            </div>
+            
+        </div>
+    </div>
+
+</section>
+  
+
+<section class="subsect1">
+    <div class="container">
+        <div class="row " style="padding-top:100px;">
+            <div class="col-md-3">
+                <h2>Subscriptions</h2>
+            </div>
+            <div class="col-md-9"></div>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+            <p>we offer the following Subscription packages: </p>
+            </div>
+            <div class="col-md-5"></div>
+            <div class="col-md-3 d-flex justify-content-center align-items-center">
+<!--                <div class="subsect1row1">-->
+<!--                    <p class="subsect1row1p">Yearly <span class="subsect1rowsp">Monthly</span></p>-->
+
+                    <!--<button class="subsect1row1btn">Yearly</button>-->
+                    <!--<button class="subsect1row1btn" style="background-color:#7C62F6; color: #fff;" data-toggle="tooltip" data-placement="top" title="Save 20%" >Monthly</button>-->
+
+<!--                </div>-->
+            </div>
+        </div>
+        <div class="row pb-4 mt-3 g-3">
+            <div class="col-md-4 p-1">
+                <div class="subsect1row2div4" style="border-top-color:#A1A1AA ">
+                    <div>
+                        <p class="subsect2row2p mb-0">Free</p>
+                        <p class="mt-0 mb-4">Basic access to the website</p>
+                    </div>
+                    
+                    <div>
+                        <h3><b>$0</b><span class="subsect2row2psm">/month</span></h3>
+                    </div>
+                    <div>
+                        <p class="mb-0 mt-4" style="font-weight:bold; font-size:16px;">Shift Access allowed :</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>View shift listing</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Email notification</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Single-user account</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Mobile device compatibility</p>
+                        <!--<p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>What you get</p>-->
+                    </div>
+                   <button
+                        class="subsect2getstbtn mt-5"
+                        onclick="window.location.href='{{ url_for('main_routes.login_page')}}'"
+                    >
+                        Get started
+                    </button>
+
+                </div>
+            </div>
+            <div class="col-md-4 p-1">
+                <div class="subsect1row2div4" style="border-top-color:#F59E0B">
+                    <div>
+                        <p class="subsect2row2p mb-0">Starter</p>
+                        <p class="mt-0 mb-4">Best for personal use</p>
+                    </div>
+
+                    <div>
+                        <h3><b>$100</b><span class="subsect2row2psm">/1-100Shifts</span></h3>
+                    </div>
+                    <div>
+                        <p class="mb-0 mt-4" style="font-weight:bold; font-size:16px;">Access up to 1-100 shifts:</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Complete access to shift listing</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Email notifications</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Single user accounts</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Mobile device compatible</p>
+                        <!--<p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>What you get</p>-->
+                    </div>
+                        <button
+                        class="subsect2getstbtn mt-5"
+                        onclick="window.location.href='{{ url_for('main_routes.login_page')}}'"
+                    >
+                        Get started
+                    </button>
+                    
+
+                </div>
+            </div>
+            <div class="col-md-4 p-1">
+                <div class="subsect1row2div4" style="border-top-color:#10B981">
+                    <div>
+                        <p class="subsect2row2p mb-0">Executive</p>
+                        <p class="mt-0 mb-4">Best for business use</p>
+                    </div>
+
+                    <div>
+                        <h3><b>$160</b><span class="subsect2row2psm">/101-200Shifts</span></h3>
+                    </div>
+                    <div>
+                        <p class="mb-0 mt-4" style="font-weight:bold; font-size:16px;">Access up to 101-200 shifts:</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Complete access to shift listing</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Email notifications</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Single-user account </p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Mobile device compatible</p>
+                        <!--<p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>What you get</p>-->
+                    </div>
+                    <button
+                        class="subsect2getstbtn mt-5"
+                        onclick="window.location.href='{{ url_for('main_routes.login_page')}}'"
+                    >
+                        Get started
+                    </button>
+
+                </div>
+            </div>
+            <div class="col-md-4 p-1">
+                <div class="subsect1row2div4" style="border-top-color:#10B981">
+                    <div>
+                        <p class="subsect2row2p mb-0">Business</p>
+                        <p class="mt-0 mb-4">Best for business use</p>
+                    </div>
+
+                    <div>
+                        <h3><b>$300</b><span class="subsect2row2psm">/201-300Shifts</span></h3>
+                    </div>
+                    <div>
+                        <p class="mb-0 mt-4" style="font-weight:bold; font-size:16px;">Access up to 201-300 shifts:</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Complete access to shift listing</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Email notifications</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Single-user account </p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Mobile device compatible</p>
+                        <!--<p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>What you get</p>-->
+                    </div>
+                    <button
+                        class="subsect2getstbtn mt-5"
+                        onclick="window.location.href='{{ url_for('main_routes.login_page')}}'"
+                    >
+                        Get started
+                    </button>
+
+                </div>
+            </div>
+            <div class="col-md-4 p-1">
+                <div class="subsect1row2div4" style="border-top-color:#10B981">
+                    <div>
+                        <p class="subsect2row2p mb-0">Corporate</p>
+                        <p class="mt-0 mb-4">Best for Corporate use</p>
+                    </div>
+
+                    <div>
+                        <h3><b>$500</b><span class="subsect2row2psm">/Unlimited Shifts</span></h3>
+                    </div>
+                    <div>
+                        <p class="mb-0 mt-4" style="font-weight:bold; font-size:16px;">Access up to Unlimited shifts:</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Complete access to shift listing</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Email notifications</p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Single-user account </p>
+                        <p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>Mobile device compatible</p>
+                        <!--<p class="subsect2row2p2"><span style="font-size:20px; color:#0d6efd;font-weight:bold; margin-right:10px">✓</span>What you get</p>-->
+                    </div>
+                    <button
+                        class="subsect2getstbtn mt-5"
+                        onclick="window.location.href='{{ url_for('main_routes.login_page')}}'"
+                    >
+                        Get started
+                    </button>
+
+                </div>
+            </div>
+            <div class="col-md-4 p-1">
+    <div class="subsect1row2div4" style="border-top: 20px solid #87A294; text-align: center; position: relative; background-color: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
+        <div style="padding: 20px;">
+            <img src="{{url_for ('static' , filename='Images/HomeImages/sublastpng.jpg')}}" 
+     alt="Person with gear" 
+     class="img-fluid " />
+
+        </div>
+        <button
+            class="subsect2getstbtn btn btn-primary"
+            style="width: 80%; background-color: #2C5491; color: white; border: none; font-size: 18px; cursor: pointer; border-radius: 5px;"
+            onclick="window.location.href='{{ url_for('main_routes.login_page')}}'"
+        >
+            Get started
+        </button>
+    </div>
+</div>
+
+<!--           <div class="col-md-4 p-1">-->
+<!--    <div class="subsect1row2div4" style="border-top-color:##87A294; text-align: center; height: 100%; position: relative;">-->
+<!--        <button-->
+<!--            class="subsect2getstbtn"-->
+<!--            style="width: 100%; height: 100%; background-color: #7C62F6; color: white; border: none; font-size: 18px; cursor: pointer;"-->
+<!--            onclick="window.location.href='https://shift-ally.com/signup/'"-->
+<!--        >-->
+<!--            Get started-->
+<!--        </button>-->
+<!--    </div>-->
+<!--</div>-->
+
+
+
+
+
+<!--            <div class="col-md-6">-->
+<!--                <div class="subsect1row2div2">-->
+<!--                    <div>-->
+<!--                        <h3 class="subsect2row2p">Bi-annual</h3>-->
+<!--                    </div>-->
+<!--                    <div>-->
+<!--                        <h3>$720.00 <span class="subsect2row2psm">/month</span></h3>-->
+<!--                    </div>-->
+<!--                    <div>-->
+<!--                        <p class="subsect2row2p2">Larger agencies can benefit from our long-term subscription, which offers stability and ongoing support as you continue to expand.-->
+<!--                            <br>-->
+<!--                            <br>-->
+<!--                            Enjoy consistent access to premium shifts, ensuring your agency remains competitive in the marketplace.-->
+<!--                            <br>-->
+<!--                            <br>-->
+<!--                            This plan provides a cost-effective solution for managing your workforce, reducing overtime costs, and improving overall efficiency.-->
+<!--                            <br>-->
+<!--                            <br>-->
+<!--                            With a long-term commitment, you can fully integrate our tools into your operations, driving sustained growth and success for your agency.-->
+<!--                            -->
+<!--                            -->
+<!--                             </p>-->
+<!--                    </div>-->
+<!--                   -->
+<!--                    <button class="subsect2getstbtn">-->
+<!--                        Get started-->
+<!--                    </button>-->
+<!--                </div>-->
+<!--            </div>-->
+           
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="subsect5">
+    <div class="container">
+        <div class="row subsec5row" style="padding-bottom:20px">
+            <h2>Customer Feedback</h2>
+        </div>
+    <div id="testimonialCarousel" class="carousel slide" data-ride="carousel" data-interval="5000">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="testimonial">
+                <div class="d-flex align-items-center" style="gap:15px">
+                    <img src="{{url_for ('static' , filename='Images/HomeImages/userrev.png')}}" style="width:20px" alt="Customer 1">
+                 <p class="name">Michael Smith</p>
+                </div>
+
+                  <div class="stars">★★★★★</div>
+                  <p class="review">ShiftSwap has been a lifesaver for my retail business. The user-friendly interface makes scheduling easy, and the team communication features have reduced no-shows drastically. I couldn't imagine going back to spreadsheets!</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="testimonial">
+                <div class="d-flex align-items-center" style="gap:15px">
+                    <img src="{{url_for ('static' , filename='Images/HomeImages/userrev.png')}}" style="width:20px" alt="Customer 1">
+                 <p class="name">Emma Johnson</p>
+                </div>
+
+                  <div class="stars">★★★★★</div>
+                  <p class="review">I use ShiftSwap to manage schedules at my fitness studio. It's super intuitive and helps me handle shift swaps without the endless back-and-forth. The only feature I’d love to see is integration with payroll software, but overall, it’s fantastic!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+<!--      <div class="carousel-item">-->
+<!--        <div class="row">-->
+<!--          <div class="col-md-6">-->
+<!--            <div class="testimonial">-->
+<!--              <p>"Curabitur vehicula felis ut lorem efficitur imperdiet."</p>-->
+<!--              <h5>- Mike Johnson</h5>-->
+<!--            </div>-->
+<!--          </div>-->
+<!--          <div class="col-md-6">-->
+<!--            <div class="testimonial">-->
+<!--              <p>"Aliquam erat volutpat. Fusce a mi auctor, feugiat mauris id, pellentesque."</p>-->
+<!--              <h5>- Sarah Brown</h5>-->
+<!--            </div>-->
+<!--          </div>-->
+<!--        </div>-->
+<!--      </div>-->
+    </div>
+
+    <!-- Carousel Indicators -->
+    <ol class="carousel-indicators">
+      <li data-target="#testimonialCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#testimonialCarousel" data-slide-to="1"></li>
+    </ol>
+  </div>
+        </div>
+</section>
+<!--<section class="subsect5">-->
+<!--    <div class="container">-->
+<!--        <div class="row subsec5row" style="padding-bottom:20px">-->
+<!--            <h2>Customer Feedback</h2>-->
+<!--        </div>-->
+<!--        <div class="row subsec5row">-->
+<!--            <div class="feedback-card">-->
+<!--                <img src="customer1.jpg" alt="Customer 1">-->
+<!--                <div class="content">-->
+<!--                  <div class="name">John Doe</div>-->
+<!--                  <div class="stars">★★★★★</div>-->
+<!--                  <p class="review">This is a fantastic product! I am really pleased with the results and would recommend it to others.</p>-->
+<!--                </div>-->
+<!--              </div>-->
+<!--            -->
+<!--              &lt;!&ndash; Feedback Card 2 &ndash;&gt;-->
+<!--              <div class="feedback-card">-->
+<!--                <img src="customer2.jpg" alt="Customer 2">-->
+<!--                <div class="content">-->
+<!--                  <div class="name">Jane Smith</div>-->
+<!--                  <div class="stars">★★★★☆</div>-->
+<!--                  <p class="review">Good quality and amazing service. Very satisfied with my purchase!</p>-->
+<!--                </div>-->
+<!--              </div>-->
+<!--            -->
+<!--              &lt;!&ndash; Feedback Card 3 &ndash;&gt;-->
+<!--              <div class="feedback-card">-->
+<!--                <img src="customer3.jpg" alt="Customer 3">-->
+<!--                <div class="content">-->
+<!--                  <div class="name">Alice Brown</div>-->
+<!--                  <div class="stars">★★★★★</div>-->
+<!--                  <p class="review">Exceptional experience! I will definitely come back again. Thank you for everything.</p>-->
+<!--                </div>-->
+<!--              </div>-->
+<!--              -->
+<!--            -->
+<!--          </div>-->
+<!--    </div>-->
+<!--</section>-->
+<section class="contact_sec">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Contact Us</h2>
+                <p>We’re here to help you explore how our product can enhance your staffing  agency’s operations. For more information or  to access a demo, reach out to us via the emails below or fill out the  contact form. We’ll get  back to you promptly to discuss how we can support your agency’s growth and success.</p>
+                <div style="width:80%">
+                <img src="{{ url_for('static', filename='Images/HomeImages/contactimg.png') }}" style="width:100%" />
+                    </div>
+            </div>
+            <div class="col-md-6">
+                <p style="color: #FFFFFF">Would you like to contact us? Fill out this form and one of our representatives will reach out to you. </p>
+                <form method="POST" action="/submit">
+                  <div class="row g-4 mt-3">
+                    <div class="col-md-6">
+                      <input type="text" name="first_name" class="form-control" placeholder="First Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="last_name" class="form-control" placeholder="Last Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="email" name="email" class="form-control" placeholder="Email">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="number" name="phone_number" class="form-control" placeholder="Phone Number">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="street_address" class="form-control" placeholder="Street Address">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="city_name" class="form-control" placeholder="City">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="state_name" class="form-control" placeholder="State">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="zipcode" class="form-control" placeholder="Zip Code">
+                    </div>
+                      <div class="col-md-6">
+                      <input type="text" name="company_name" class="form-control" placeholder="Company">
+                    </div>
+                    <div class="col-md-6">
+                      <select id="inputState" name="staffing_agency" class="form-control" >
+                        <option selected value="#515566">--Select Staffing Agency--</option>
+                        <option value="Health care">Health care </option>
+                        <option value="Transportation">Transportation</option>
+                        <option value="Retail">Retail</option>
+                        <option value="Hospitality">Hospitality</option>
+                        <option value="Manufacturing">Manufacturing</option>
+                      </select>
+                    </div>
+                      <div class="col-md-6">
+                        <input type="password" name="password" class="form-control" placeholder="Password">
+                      </div>
+
+                  </div>
+                    <div class=" mt-5">
+                      <button type="submit" class="contact_btn" disabled>Get Access</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+function showHealthCareModal() {
+  // Create the modal HTML dynamically
+  const modalHtml = `
+    <div id="healthcare-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+        <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+            <div style="text-align: right;">
+                <button onclick="closeHealthCareModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+            </div>
+            <h2>Health Care</h2>
+            <p>A healthcare shift scheduler is a tool that helps manage the work schedules of medical staff, such as doctors and nurses. Shift schedulers can help you create and manage schedules, track time, and coordinate your team. Our healthcare overtime optimization software helps you to make the most of your healthcare bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+            <img src="{{ url_for('static', filename='Images/HomeImages/mod1.png') }}" style="width:50%;height:50%" alt="Health Care Image" />
+            <br><br>
+            <button type="button" onclick="closeHealthCareModal()" class="btn btn-secondary">Close</button>
+            <br><br>
+            <a href="https://shift-ally.com/healthcaresignup" class="btn btn-secondary">Get Started</a>
+        </div>
+    </div>
+  `;
+
+  // Append the modal to the body
+  const modalElement = document.createElement('div');
+  modalElement.innerHTML = modalHtml;
+  document.body.appendChild(modalElement);
+}
+
+function closeHealthCareModal() {
+  // Remove the modal from the body
+  const modalElement = document.getElementById('healthcare-modal');
+  if (modalElement) {
+    modalElement.remove();
+  }
+}
+
+
+function showTransportationModal() {
+  // Create the modal HTML dynamically
+  const modalHtml = `
+    <div id="transportation-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+        <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+            <div style="text-align: right;">
+                <button onclick="closeTransportationModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+            </div>
+            <h2>Transportation</h2>
+            <p>Transportation shift scheduling software helps businesses manage employee schedules and time off, track hours worked, and communicate with employees. Our transportation overtime optimization software helps you to make the most of your transportation bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+            <img src="{{ url_for('static', filename='Images/HomeImages/mod2.png') }}" style="width:50%;height:50%" alt="Transportation Image" />
+            <br><br>
+            <button type="button" onclick="closeTransportationModal()" class="btn btn-secondary">Close</button>
+            <br><br>
+            <a href="https://shift-ally.com/transportationsignup" class="btn btn-secondary">Get Started</a>
+        </div>
+    </div>
+  `;
+
+  // Append the modal to the body
+  const modalElement = document.createElement('div');
+  modalElement.innerHTML = modalHtml;
+  document.body.appendChild(modalElement);
+}
+
+function closeTransportationModal() {
+  // Remove the modal from the body
+  const modalElement = document.getElementById('transportation-modal');
+  if (modalElement) {
+    modalElement.remove();
+  }
+}
+
+
+function showRetailModal() {
+  // Create the modal HTML dynamically
+  const modalHtml = `
+    <div id="retail-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+        <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+            <div style="text-align: right;">
+                <button onclick="closeRetailModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+            </div>
+            <h2>Retail</h2>
+            <p>A retail shifts scheduler creates weekly schedules for employees working in a retail store. The schedule outlines when employees start and end their shifts, as well as any breaks or rotations. Our retail overtime optimization software helps you to make the most of your retail bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+            <img src="{{ url_for('static', filename='Images/HomeImages/mod3.png') }}" style="width:50%;height:50%" alt="Retail Image" />
+            <br><br>
+            <button type="button" onclick="closeRetailModal()" class="btn btn-secondary">Close</button>
+            <br><br>
+            <a href="https://shift-ally.com/retailsignup" class="btn btn-secondary">Get Started</a>
+        </div>
+    </div>
+  `;
+
+  // Append the modal to the body
+  const modalElement = document.createElement('div');
+  modalElement.innerHTML = modalHtml;
+  document.body.appendChild(modalElement);
+}
+
+function closeRetailModal() {
+  // Remove the modal from the body
+  const modalElement = document.getElementById('retail-modal');
+  if (modalElement) {
+    modalElement.remove();
+  }
+}
+
+
+function showHospitalityModal() {
+  // Create the modal HTML dynamically
+  const modalHtml = `
+    <div id="hospitality-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+        <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+            <div style="text-align: right;">
+                <button onclick="closeHospitalityModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+            </div>
+            <h2>Hospitality</h2>
+            <p>A hospitality shifts scheduler is a tool that helps you organize employee work schedules in the hospitality industry. It can help you assign employees to shifts, track time, and communicate with employees. Our hospitality overtime optimization software helps you to make the most of your hospitality bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+            <img src="{{ url_for('static', filename='Images/HomeImages/mod4.png') }}" style="width:50%;height:50%" alt="Hospitality Image" />
+            <br><br>
+            <button type="button" onclick="closeHospitalityModal()" class="btn btn-secondary">Close</button>
+            <br><br>
+            <a href="https://shift-ally.com/hospitalitysignup" class="btn btn-secondary">Get Started</a>
+        </div>
+    </div>
+  `;
+
+  // Append the modal to the body
+  const modalElement = document.createElement('div');
+  modalElement.innerHTML = modalHtml;
+  document.body.appendChild(modalElement);
+}
+
+function closeHospitalityModal() {
+  // Remove the modal from the body
+  const modalElement = document.getElementById('hospitality-modal');
+  if (modalElement) {
+    modalElement.remove();
+  }
+}
+
+
+function showManufacturingModal() {
+  // Create the modal HTML dynamically
+  const modalHtml = `
+    <div id="manufacturing-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+        <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+            <div style="text-align: right;">
+                <button onclick="closeModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+            </div>
+            <h2>Manufacturing</h2>
+            <p>A manufacturing workers shifts scheduler assigns work times to employees to ensure that production demands are met. This process also involves determining overtime and scheduling policies. Our manufacturing overtime optimization software helps you to make the most of your manufacturing bottom line goals by diverting excess hours to other operatives at the normal base costs</p>
+            <img src="{{ url_for('static', filename='Images/HomeImages/mod5.png') }}" style="width:50%;height:50%" alt="Manufacturing Image" />
+            <br><br>
+            <button type="button" onclick="closeModal()" class="btn btn-secondary">Close</button>
+            <br><br>
+            <a href="https://shift-ally.com/manufacturesignup" class="btn btn-secondary">Get Started</a>
+        </div>
+    </div>
+          `;
+        
+          // Append the modal to the body
+          const modalElement = document.createElement('div');
+          modalElement.innerHTML = modalHtml;
+          document.body.appendChild(modalElement);
+        }
+        
+        function closeModal() {
+          // Remove the modal from the body
+          const modalElement = document.getElementById('manufacturing-modal');
+          if (modalElement) {
+            modalElement.remove();
+          }
+        }
+
+    const dropdownItems = document.querySelectorAll('.dropdown-item');
+  
+    dropdownItems.forEach(item => {
+        item.addEventListener('click', function(event) {
+            // Get the selected text
+            const selectedValue = event.target.textContent;
+            
+           
+            console.log("Selected Staffing Agency:", selectedValue);
+            
+            if (selectedValue === "Health Care") {
+                // Show the modal for Health Care
+                showHealthCareModal();
+            }
+            else if (selectedValue === "Transportation") {
+                // Show the modal for Health Care
+                showTransportationModal();
+            }
+            else if (selectedValue === "Retail") {
+                // Show the modal for Health Care
+                showRetailModal();
+            }
+            else if (selectedValue === "Hospitality") {
+                // Show the modal for Health Care
+                showHospitalityModal();
+            }
+            else if (selectedValue === "Manufacturing") {
+                // Show the modal for Health Care
+                // const healthCareModal = new bootstrap.Modal(document.getElementById('healthCareModal5'));
+                // healthCareModal.show();
+                showManufacturingModal();
+            }
+        });
+    });
+    
+     
+
+
+</script>
+{% include "Home_pageTemplates/chatbot_widget.html" %}
+
+
+{% include "Home_pageTemplates/footer.html" %}

@@ -1,0 +1,86 @@
+{% include "Admindashboardtemp/header.html" %}
+
+<main class="col-md-9 col-lg-10 ms-auto content ">
+
+    <div class="container mt-4">
+        <!-- All Pages Heading -->
+        <div class="row">
+            <div class="col-md-3">
+            <h2 class="all-pages-heading">All Pages</h2>
+            </div>
+            <div class="col-md-6"></div>
+            <div class="col-md-3">
+                <div class="adminhome-card">
+                    <img src="https://via.placeholder.com/50" alt="User Avatar">
+                    <div class="text">
+                        <strong>Welcome, Admin</strong>
+                        <p>Last login time</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <!-- Main Content -->
+        <div class="sections-box">
+            <h3 class="home-heading">Contact Us</h3>
+
+            <!-- Accordion Sections -->
+            <div class="accordion" id="mainAccordion">
+
+            <!-- Form Section -->
+            <div class="accordion" id="contactAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#heroSection" aria-expanded="true">
+                            Hero Section
+                        </button>
+                    </h2>
+                    <div id="heroSection" class="accordion-collapse collapse show" data-bs-parent="#contactAccordion">
+                        <div class="accordion-body">
+                            <form>
+                                <div class="mb-3">
+                                    <label class="form-label">Contact Us</label>
+                                    <input type="text" class="form-control" placeholder="Text">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Would you like to contact us? Fill out this form and one of our representatives will reach out to you.</label>
+                                    <input type="text" class="form-control" placeholder="Text">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Description</label>
+                                    <input type="text" class="form-control" placeholder="Text">
+                                </div>
+                                <div class="mb-3 d-flex justify-content-between align-items-center">
+                                    <input type="file" class="form-control-file" accept="image/*" onchange="handleFileSelect(event)">
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+   
+
+</main>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@coreui/coreui@4.2.0/dist/js/coreui.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<script>
+document.querySelector('.sidebar-toggle').addEventListener('click', function() {
+  document.querySelector('.sidebar').classList.toggle('show');
+});
+</script>
+
+
+{% include "Admindashboardtemp/footer.html" %}

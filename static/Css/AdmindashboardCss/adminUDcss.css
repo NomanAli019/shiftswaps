@@ -1,0 +1,74 @@
+.search-containeradmin {
+    position: relative;
+    width: 100%;
+}
+.search-inputadmin {
+    width: 100%;
+    padding: 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+    font-size: 14px;
+    background-color: white;
+    color: #666;
+}
+.search-inputadmin::placeholder {
+    color: #aaa;
+}
+.search-iconadmin {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #aaa;
+    font-size: 16px;
+}
+
+.custom-tableadmin {
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #ddd;
+    background-color: #f8f7fc;
+}
+.custom-tableadmin th, .custom-tableadmin td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+.custom-tableadmin th {
+    background-color: #f1effb;
+}
+.custom-tableadmin td {
+    height: 40px;
+}
+
+
+
+
+.profile-containeradmin {
+    background: #f8f7fc;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+.form-controladmin {
+    background: #fff;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    height: 45px;
+}
+.form-labeladmin {
+    font-weight: 500;
+    color: #333;
+}
+.save-btnadmin {
+    background: #5a30e0;
+    color: white;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 10px 20px;
+    border: none;
+}
+.save-btnadmin:hover {
+    background: #4b27c1;
+}

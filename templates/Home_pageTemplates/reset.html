@@ -1,0 +1,37 @@
+{% include "Home_pageTemplates/header.html" %}
+
+
+<section>
+    <div class="container " style="height:110vh;">
+        <div class="row pt-5">
+            <div class="col-md-6 loginsect1col">
+                <div>
+                    <h3>ShiftSwap</h3>
+                </div>
+                <div>
+                    <p>Reset Your Password</p>
+                </div>
+                <div>
+                    <p class="loginsect1p">Enter your email to recover your password</p>
+                </div>
+                <div class="form-group">
+                    <input id="resetemail" type="email" class="form-control custom-input" placeholder="Email">
+                </div>
+                
+            
+                <!-- Other elements -->
+              
+                <button class="btn btn-primary login-btn" onclick="resetting()">Reset</button>
+               
+            </div>
+            <div class="col-md-6 loginsect1co2">
+                <div class="">
+                    <img src="{{url_for ('static' , filename='Images/HomeImages/resetimg.png')}}"  >  
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% include "Home_pageTemplates/footer.html" %}

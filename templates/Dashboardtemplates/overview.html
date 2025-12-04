@@ -1,0 +1,130 @@
+{% include "Dashboardtemplates/header.html" %}
+
+    <!-- Main Content -->
+    <div class="" style="flex-grow: 2; padding: 20px;">
+      <!-- Your main content goes here -->
+
+    <section class="container-fluid">
+      <div class="container">
+        <div class="row sect1row1" style="margin-top:40px">
+            <div class="col-lg-2">
+              <p class="sect1row1p1">Overview</p>
+            </div>
+            <div class="col-lg-7"></div>
+            <div class="col-lg-1 sect1div" >
+            <div class="sect1headap"></div>
+              <p class="pstatus">Approved</p>
+            </div>
+            <div class="col-lg-1 sect1div" >
+            <div class="sect1headpe"></div>
+            <p class="pstatus">Pending</p>
+            </div>
+            <div class="col-lg-1 sect1div" >
+            <div class="sect1headava"></div>
+            <p class="pstatus">Available</p>
+            </div>
+        </div>
+       
+        <div class="row sect1row2" >
+          <div class="col-xl-1">
+          </div>
+          <div class="col-xl-4">
+            <form class="d-flex search-container">
+              <input class="form-control2 me-2" type="search" placeholder="City,State" aria-label="Search">
+            </form>
+          </div>
+          <div class="col-xl-4">
+            
+            <div class="dropdown custom-dropdown">
+              <button class="btn  dropdown-toggle d-flex align-items-center" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-chevron-down me-2"></i>
+                Select an option
+              </button>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                <li><a class="dropdown-item" href="#">Option 1</a></li>
+                <li><a class="dropdown-item" href="#">Option 2</a></li>
+                <li><a class="dropdown-item" href="#">Option 3</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-3">
+            <button class="btn sect1custom-button1 d-flex justify-content-center align-items-center" style="width: 150px;">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container mt-4 sect3">
+        <div class="row mt-3">
+          <div class="col-md-1 " >
+          <p class="sect3row1col1">Today </p>
+          </div>
+          <div class="col-md-3">
+
+          </div>
+          <div class="col-md-4 sect3row1col2 d-flex align-items-center justify-content-center">
+            <img src="{{ url_for('static', filename='Images/DashboardImages/left-chevron.png') }}" alt="Left Chevron" class="sect3row1imgs" style="margin-right:20px">
+            <p class="mb-0 mx-2 ">May 21-26, 2024</p>
+            <img src="{{ url_for('static', filename='Images/DashboardImages/chevron.png') }}" alt="Right Chevron" class="sect3row1imgs" style="margin-left:20px">   
+          </div>
+          
+          <div class="col-md-4  col-md-3sect3 d-flex mb-4" >
+            <div class="time-boxs">Year</div>
+            <div class="time-box">Week</div>
+            <div class="time-box">Month</div>
+            <div class="time-boxe">Day</div>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-bordered">
+            <thead class=" theadset" >
+              <tr >
+                <th class="sect3table">
+                  <img src="{{ url_for('static', filename='Images/DashboardImages/clock.png') }}" alt="Icon" class="table-icon">
+                </th>
+                <th class="sect3table">Monday</th>
+                <th class="sect3table">Tuesday</th>
+                <th class="sect3table">Wednesday</th>
+                <th class="sect3table">Thursday</th>
+                <th class="sect3table">Friday</th>
+                <th class="sect3table">Saturday</th>
+                <th class="sect3table">Sunday</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="sect3table">1</th>
+                <td class="sect3table">Data 1</td>
+                <td class="sect3table">Data 2</td>
+                <td class="sect3table">Data 3</td>
+                <td class="sect3table">Data 4</td>
+                <td class="sect3table">Data 5</td>
+                <td class="sect3table">Data 6</td>
+                <td class="sect3table">Data 7</td>
+              </tr>
+              <tr>
+                <th class="sect3table">2</th>
+                <td class="sect3table">Data 5</td>
+                <td class="sect3table">Data 6</td>
+                <td class="sect3table">Data 7</td>
+                <td class="sect3table">Data 8</td>
+                <td class="sect3table">Data 5</td>
+                <td class="sect3table">Data 6</td>
+                <td class="sect3table">Data 7</td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+    </div>
+      
+    </section>
+
+  </div>
+</div>
+  
+    
+
+ {% include "Dashboardtemplates/footer.html" %}

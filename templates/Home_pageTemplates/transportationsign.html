@@ -1,0 +1,88 @@
+{% include "Home_pageTemplates/header.html" %}
+
+
+<section class="contact_sec">
+    <div class="container ">
+        <div class="row pt-5" >
+            <div class="col-md-4">
+                <h2>Introduction</h2>
+                <h5 style="color: #FFFFFF;padding-bottom:10px">Sign up for an account today</h5>
+                <h3  style="color:#7C62F6;padding-bottom:10px">What is Shiftally?</h3>
+                <p>
+                    Shiftally is a powerful tool designed to improve shift referrals in the Transportation industry.
+                    <br><br>
+                    It streamlines the process of filling shifts, ensuring that your team always has the right coverage at the right time.
+                    <br><br>
+                    With Shiftally, you can manage shifts referrals effortlessly, reducing the administrative burden on your team.
+                </p>
+
+                <div class="sub_footer">
+                </div>
+                <h3  style="color:#7C62F6;padding-bottom:10px">Key Features</h3>
+                <p> <span style="color:white;font-weight:400">Shift Sharing: </span> Easily share and swap shifts across agencies, ensuring flexibility and better work-life balance.</p>
+                <p> <span style="color:white;font-weight:400">Shift Marketplace: </span> View and manage all shifts in a user-friendly format, keeping your team organized and informed.</p>
+                <div class="sub_footer">
+                </div>
+                <h3  style="color:#7C62F6;padding-bottom:10px">Benefits</h3>
+                <p> <span style="color:white;font-weight:400">Increased Efficiency: </span>Streamline shift management, reducing the time and effort needed to fill shifts</p>
+                <p> <span style="color:white;font-weight:400">Improved Coverage: </span> Ensure that your facility is always staffed with the right people at the right time, enhancing patient care.</p>
+                <p> <span style="color:white;font-weight:400">Cost Reduction: </span> By optimizing shift allocation, you can significantly reduce overtime costs and minimize staffing shortages.</p>
+                <p> <span style="color:white;font-weight:400">Enhanced Team Satisfaction:</span>Empower your team with more control over their schedules, leading to higher job satisfaction and retention.</p>
+            </div>
+            <div class="col-md-2"></div>
+            <div class="col-md-6">
+                <p style="color: #FFFFFF">Sign up for an account today</p>
+                <form method="POST" action="/submit">
+                  <div class="row g-4 mt-3">
+                    <div class="col-md-6">
+                      <input type="text" name="first_name" class="form-control" placeholder="First Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="last_name" class="form-control" placeholder="Last Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="email" name="email" class="form-control" placeholder="Email">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="number" name="phone_number" class="form-control" placeholder="Phone Number">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="street_address" class="form-control" placeholder="Street Address">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="city_name" class="form-control" placeholder="City">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="state_name" class="form-control" placeholder="State">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="zipcode" class="form-control" placeholder="Zip Code">
+                    </div>
+                      <div class="col-md-6">
+                      <input type="text" name="company_name" class="form-control" placeholder="Company">
+                    </div>
+                    <div class="col-md-6">
+                        <select id="inputState" name="staffing_agency" class="form-control" onchange="changeAgency(this)">
+    <option selected value="">--Select Staffing Agency--</option>
+    <option value="Health Care">Health Care</option>
+    <option value="Transportation">Transportation</option>
+    <option value="Retail">Retail</option>
+    <option value="Hospitality">Hospitality</option>
+    <option value="Manufacturing">Manufacturing</option>
+</select>
+                      </div>
+                      <div class="col-md-6">
+                        <input type="password" name="password" class="form-control" placeholder="Password">
+                      </div>
+
+                  </div>
+                    <div class=" mt-5">
+                      <button type="submit" class="contact_btn" disabled>Get Access</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% include "Home_pageTemplates/chatbot_widget.html" %}
+{% include "Home_pageTemplates/footer.html" %}

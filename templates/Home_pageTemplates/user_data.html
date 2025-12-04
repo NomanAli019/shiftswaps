@@ -1,0 +1,24 @@
+{% include "Home_pageTemplates/header.html" %}
+
+    <div class="user-confirmation-container">
+        <h1 >Confirm Your Data</h1>
+        <p id="fname"><strong>First Name:</strong> {{ first_name }}</p>
+        <p id="lname"><strong>Last Name:</strong> {{ last_name }}</p>
+        <p id="email"><strong>Email:</strong> {{ email }}</p>
+        <p id="phnum"><strong>Phone Number:</strong> {{ phone_number }}</p>
+        <p id="streetnum"><strong>Street Address:</strong> {{ street_address }}</p>
+        <p id="city"> <strong>City:</strong> {{ city }}</p>
+        <p id="state"><strong>State:</strong> {{ state }}</p>
+        <p id="zipcod"><strong>Zip Code:</strong> {{ zip_code }}</p>
+        <p id="compa"><strong>Company:</strong> {{ company }}</p>
+        <p id="shift"><strong>Shift:</strong> {{ shift }}</p>
+        <p id="password"><strong>Password:</strong> {{ password }}</p>
+
+
+        <div class="user-buttons">
+            <button id="ok-button" class="user-confirm" onclick="handleSubmit()">OK</button>
+            <button id="cancel-button" class="user-cancel">Cancel</button>
+        </div>
+    </div>
+    {% include "Home_pageTemplates/chatbot_widget.html" %}
+    {% include "Home_pageTemplates/footer.html" %}

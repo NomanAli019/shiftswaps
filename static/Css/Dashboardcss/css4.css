@@ -1,0 +1,38 @@
+.dash_shedulesect1{
+    margin-top: 15px; 
+    display: flex; gap: 10px;
+}
+.start_date {
+    
+    width: 180px;
+    height: 40px;
+    padding: 4px; 
+    border-radius: 7px; 
+     border: 1px solid #F1F1FF;
+}
+
+.start_location{
+    width: 180px;
+    height: 40px;
+    padding: 4px; 
+    border-radius: 7px; 
+     border: 1px solid #F1F1FF;
+}
+
+.dash_shedule_start_numbersect1{
+    width: 120px;
+    height: 40px;
+    padding: 4px; 
+    border-radius: 7px; 
+     border: 1px solid #F1F1FF;
+}
+
+.form-display{
+    display: none;
+}
+
+.btn-primary{
+    background-color:  #3A21A0;
+    color: white;
+}
+

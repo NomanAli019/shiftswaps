@@ -1,0 +1,204 @@
+{% include "Home_pageTemplates/header.html" %}
+
+<section class="gif-background-section">
+    <div class="container">
+    <div class="row g-3 d-flex align-items-center ">
+        <div class="col-md-5 ">
+            <div>
+            <h1 class="HomeSect1Head1"> About Us</h1>
+        </div>
+        <div>
+            <p class="homesect1col1p"> We design and develop software to help staffing agencies lower costs and improve profitability</p>
+        </div>
+        <div>
+            <p class="homesect1col1p2"> 
+                At our core, we are dedicated to helping staffing agencies enhance and grow their businesses.
+                
+                Our goal is to facilitate smarter shift management by reducing overtime costs and making it easier to access better shifts.
+                
+                We believe in democratizing opportunities, ensuring that every agency, regardless of size, can access the best shifts available.
+                
+                By streamlining operations and improving efficiency, we empower agencies to focus on what matters most: providing excellent care and support.
+             </p>
+        </div>
+       
+        </div>
+        <div class="col-md-1"></div>
+        <div class="col-md-6"  style="">
+            <img src="{{ url_for('static', filename='Images/HomeImages/Layout_Designer.png') }}" class="homesect1imgabout" />
+        </div>
+    </div>
+    </div>
+  </section>
+  <section class="sect2">
+    <div class="container">
+        <div class="row pt-4 g-5">
+            <div class="col-12">
+                <hr class="my-4">
+              </div>
+<!--            <div class="col-md-1">-->
+<!--            </div>-->
+<!--            <div class="col-md-2 homesect2divs" >-->
+<!--                <img src="{{ url_for('static', filename='Images/HomeImages/complogo1.png') }}"  />-->
+<!--                <p class="m-0">Layers</p>-->
+<!--            </div>-->
+<!--            <div class="col-md-2 homesect2divs" >-->
+<!--                <img src="{{ url_for('static', filename='Images/HomeImages/complogo2.png') }}" />-->
+<!--                <p class="m-0">Quotient</p>-->
+<!--            </div>-->
+<!--            <div class="col-md-2 homesect2divs" >-->
+<!--                <img src="{{ url_for('static', filename='Images/HomeImages/complogo3.png') }}"  />-->
+<!--                <p class="m-0">Circooles</p>-->
+<!--            </div>-->
+<!--            <div class="col-md-2 homesect2divs" >-->
+<!--                <img src="{{ url_for('static', filename='Images/HomeImages/complogo4.png') }}"  />-->
+<!--                <p class="m-0">Hourglass</p>-->
+<!--            </div>-->
+<!--            <div class="col-md-2 homesect2divs" >-->
+<!--                <img src="{{ url_for('static', filename='Images/HomeImages/complogo5.png') }}"  />-->
+<!--                <p class="m-0">Command+R</p>-->
+<!--            </div>-->
+<!--            <div class="col-md-1">-->
+<!--            </div>-->
+        </div>
+    </div>
+        </section>
+
+        <section class="key_feature_sec mt-5">
+            <div class="container">
+                <div class="row pt-5" style="padding-bottom:50px">
+                    <div class="col-md-6">
+                
+                        <h2>Our Story</h2>
+                        <p class="homesect2row3 pt-3">Our journey began with a vision to transform the staffing industry by addressing its most pressing challenges.
+                            <br><br>
+                            We recognized that agencies were struggling with high overtime costs and limited access to prime shifts, hindering their growth.
+                            <br><br>
+                            Driven by this insight, we developed a solution that not only solves these issues but also creates new opportunities for agencies to thrive.
+                            <br><br>
+                            Today, we are proud to be a trusted partner for staffing agencies, helping them navigate the complexities of shift management and achieve sustained success.
+                        </p>
+                    </div>
+                    <div class="col-md-1"></div>
+            <div class="col-md-5">
+                <div class="homesect2row4col2">
+                    <img src="{{url_for('static' , filename='Images/HomeImages/aboutusmark.png')}}"  style="width:100%" />
+                </div>
+            </div>
+
+                </div>
+            </div>
+        </section>
+
+        
+<section class="subsect5">
+    <div class="container">
+        <div class="row subsec5row" style="padding-bottom:20px">
+            <h2>Customer Feedback</h2>
+        </div>
+    <div id="testimonialCarousel" class="carousel slide" data-ride="carousel" data-interval="5000">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="testimonial">
+                <div class="d-flex align-items-center" style="gap:15px">
+                    <img src="{{url_for ('static' , filename='Images/HomeImages/userrev.png')}}" style="width:20px" alt="Customer 1">
+                 <p class="name">Michael Smith</p>
+                </div>
+
+                  <div class="stars">★★★★★</div>
+                  <p class="review">ShiftSwap has been a lifesaver for my retail business. The user-friendly interface makes scheduling easy, and the team communication features have reduced no-shows drastically. I couldn't imagine going back to spreadsheets!</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="testimonial">
+                <div class="d-flex align-items-center" style="gap:15px">
+                    <img src="{{url_for ('static' , filename='Images/HomeImages/userrev.png')}}" style="width:20px" alt="Customer 1">
+                 <p class="name">Emma Johnson</p>
+                </div>
+
+                  <div class="stars">★★★★★</div>
+                  <p class="review">I use ShiftSwap to manage schedules at my fitness studio. It's super intuitive and helps me handle shift swaps without the endless back-and-forth. The only feature I’d love to see is integration with payroll software, but overall, it’s fantastic!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Indicators -->
+    <ol class="carousel-indicators">
+      <li data-target="#testimonialCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#testimonialCarousel" data-slide-to="1"></li>
+    </ol>
+  </div>
+        </div>
+</section>
+
+<section class="contact_sec">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Contact Us</h2>
+                <p>We’re here to help you explore how our product can enhance your staffing  agency’s operations. For more information or  to access a demo, reach out to us via the emails below or fill out the  contact form. We’ll get  back to you promptly to discuss how we can support your agency’s growth and success.</p>
+                <div style="width:80%">
+                <img src="{{ url_for('static', filename='Images/HomeImages/contactimg.png') }}" style="width:100%" />
+                    </div>
+            </div>
+            <div class="col-md-6">
+                <p style="color: #FFFFFF">Would you like to contact us? Fill out this form and one of our representatives will reach out to you.</p>
+                <form method="POST" action="/submit">
+                  <div class="row g-4 mt-3">
+                    <div class="col-md-6">
+                      <input type="text" name="first_name" class="form-control" placeholder="First Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="last_name" class="form-control" placeholder="Last Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="email" name="email" class="form-control" placeholder="Email">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="number" name="phone_number" class="form-control" placeholder="Phone Number">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="street_address" class="form-control" placeholder="Street Address">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="city_name" class="form-control" placeholder="City">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="state_name" class="form-control" placeholder="State">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="zipcode" class="form-control" placeholder="Zip Code">
+                    </div>
+                      <div class="col-md-6">
+                      <input type="text" name="company_name" class="form-control" placeholder="Company">
+                    </div>
+                    <div class="col-md-6">
+                        <select id="inputState" name="staffing_agency" class="form-control" onchange="changeColor(this)">
+                          <option selected value="#515566">--Select Staffing Agency--</option>
+                          <option value="Health care ">Health care </option>
+                          <option value="Transportation">Transportation</option>
+                          <option value="Retail">Retail</option>
+                          <option value="Hospitality">Hospitality</option>
+                          <option value="Manufacturing">Manufacturing</option>
+                        </select>
+                      </div>
+                      <div class="col-md-6">
+                        <input type="password" name="password" class="form-control" placeholder="Password">
+                      </div>
+
+                  </div>
+                    <div class=" mt-5">
+                      <button type="submit" class="contact_btn" disabled>Get Access</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% include "Home_pageTemplates/chatbot_widget.html" %}
+{% include "Home_pageTemplates/footer.html" %}

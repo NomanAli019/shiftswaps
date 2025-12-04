@@ -1,0 +1,55 @@
+.dashsetting_sect1{
+    background-color: white;
+    border-radius: 10px;
+    height: 350px;
+    padding: 40px;
+    border: 1px solid #F1F1FF
+}
+.user-info2 {
+    display: flex;
+    align-items: center;
+  }
+  .user-info2 img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  .user-info2 p{
+    
+    padding-left:10px;
+    font-size:20px;
+    font-weight: 700;
+    margin: 0; 
+  }
+
+  .dashsetting_sect2p{
+    font-size:16px;
+    font-weight: 700;
+  }
+  .dashsetting_sect2div{
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    
+    padding-top: 15px;
+    padding-left: 20px;
+    height: 40px;
+    
+  }
+  .dashsetting_sect2{
+    background-color: white;
+    border-radius: 10px;
+    height: 190px;
+    padding: 40px;
+    border: 1px solid #F1F1FF;
+}
+
+.dashsetting_sect3{
+    background-color: white;
+    border-radius: 10px;
+    height: 290px;
+    padding: 40px;
+    border: 1px solid #F1F1FF;
+    margin-bottom: 100px;
+}

@@ -1,0 +1,65 @@
+{% include "Home_pageTemplates/header.html" %}
+<section class="contact_sec">
+    <div class="container ">
+        <div class="row pt-5" >
+            <div class="col-md-6">
+                <h2>Contact Us</h2>
+                <p>We’re here to help you explore how our product can enhance your staffing  agency’s operations. For more information or  to access a demo, reach out to us via the emails below or fill out the  contact form. We’ll get  back to you promptly to discuss how we can support your agency’s growth and success.</p>
+                <div style="width:80%">
+                <img src="{{ url_for('static', filename='Images/HomeImages/contactimg.png') }}" style="width:100%" />
+                    </div>
+            </div>
+            <div class="col-md-6">
+                <p style="color: #FFFFFF">Would you like to contact us? Fill out this form and one of our representatives will reach out to you.</p>
+                <form method="POST" action="/submit">
+                  <div class="row g-4 mt-3">
+                    <div class="col-md-6">
+                      <input type="text" name="first_name" class="form-control" placeholder="First Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="last_name" class="form-control" placeholder="Last Name">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="email" name="email" class="form-control" placeholder="Email">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="number" name="phone_number" class="form-control" placeholder="Phone Number">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="street_address" class="form-control" placeholder="Street Address">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="city_name" class="form-control" placeholder="City">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="state_name" class="form-control" placeholder="State">
+                    </div>
+                       <div class="col-md-6">
+                      <input type="text" name="zipcode" class="form-control" placeholder="Zip Code">
+                    </div>
+                      <div class="col-md-6">
+                      <input type="text" name="company_name" class="form-control" placeholder="Company">
+                    </div>
+                    <div class="col-md-6">
+                        <select id="inputState" name="staffing_agency" class="form-control" onchange="changeColor(this)">
+                          <option selected value="#515566">--Select Staffing Agency--</option>
+                          <option value="agency_1">Agency 1</option>
+                          <option value="agency_2">Agency 2</option>
+                          <option value="agency_3">Agency 3</option>
+                        </select>
+                      </div>
+                      <div class="col-md-6">
+                        <input type="password" name="password" class="form-control" placeholder="Password">
+                      </div>
+
+                  </div>
+                    <div class=" mt-5">
+                      <button type="submit" class="contact_btn" disabled>Get Access</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% include "Home_pageTemplates/chatbot_widget.html" %}
+{% include "Home_pageTemplates/footer.html" %}

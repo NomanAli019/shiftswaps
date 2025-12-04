@@ -1,0 +1,264 @@
+{% include "Dashboardtemplates/header.html" %}
+
+<div class="main-content" style="flex-grow: 1; padding: 20px;">
+  <!-- Your main content goes here -->
+
+    <section class="container-fluid">
+        <div class="container">
+            <div class="row sect1row1" style="margin-top:40px">
+                <div class="col-md-3">
+                    <p class="sect1row1p1">Shift Request</p>
+                </div>
+                <div class="col-md-7">
+                </div>
+                <div class="col-md-2">
+                </div>
+            </div>
+            <div class="row sect1row2">
+                <div class="col-xl-1">
+                </div>
+                <div class="col-xl-4">
+                  <form class="d-flex search-container">
+                    <input class="form-control2 me-2" type="search" placeholder="City,State" aria-label="Search">
+                  </form>
+                </div>
+                <div class="col-xl-4">
+                  
+                  <div class="dropdown custom-dropdown">
+                    <button class="btn  dropdown-toggle d-flex align-items-center" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i class="bi bi-chevron-down me-2"></i>
+                      Select an option
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                      <li><a class="dropdown-item" href="#">Option 1</a></li>
+                      <li><a class="dropdown-item" href="#">Option 2</a></li>
+                      <li><a class="dropdown-item" href="#">Option 3</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-xl-3">
+                  <button class="btn sect1custom-button1 d-flex justify-content-center align-items-center" style="width: 150px;">
+                    Search
+                  </button>
+                </div>
+              </div>
+
+              <div class="row mt-4">
+                <div class="col-md-2 d-flex align-items-center">
+                  <p class="sect1setcolorp" style="margin-right: 10px;" onclick="receivedRequest()">Received</p>
+                  <p class="sect1setcolorp"  style="margin-left: 10px;" onclick="sentRequest()">| Sent</p>
+                </div>
+                
+                <div class="col-md-7">
+                </div>
+                
+                <div class="col-md-3 col-md-33 d-flex justify-content-between">
+                    <div class="mb-2 markplacesbtn">
+                        <img src="{{ url_for('static', filename='Images/DashboardImages/list.png' ) }}" alt="listview">
+                        <p style="font-size:12px">List View</p>
+                    </div>
+                    <div class="mb-2 markplacesbtn2">
+                        <img src="{{ url_for('static', filename='Images/DashboardImages/calendar.png' ) }}" alt="calendar">
+                        <p style="font-size:12px">Calendar View</p>
+                    </div>
+                </div>
+              
+                </div>
+        </div>
+        
+
+        <div class="container my-4">
+            <div class="table-responsive table-responsive-page2"> <!-- Add this wrapper for scrollable table -->
+                <table class="table custom-table custom-table2">
+                    <thead class="theadset">
+                        <tr>
+                            <th class="sect3table marketsect2thead" style="width:170px">State Date</th>
+                            <th class="sect3table" style="width:170px">Duration</th>
+                            <th class="sect3table" style="width:170px">Location</th>
+                            <th class="sect3table" style="width:170px">Hourly Rate</th>
+                            <th class="sect3table" style="width:170px">Status</th>
+                            <th class="marketsect2theadright" style="width:170px"></th>
+                        </tr>
+                    </thead>
+                    <tbody id="receivedrequestdata" > 
+                      {% if records %}
+                      {% for record in records %}
+                        <tr>
+                          <td colspan="6">
+                          <div style="padding: 8px; border-radius: 5px; border: 1px solid #F1F1FF; margin: 0 10px;">
+                            <table class="table custom-table2" style="margin-bottom: 0;">
+                              <tr class="marketsect2tds">
+                                        <td colspan="1">
+                                          
+                                              <table class="table custom-table2" style="margin-bottom: 0;">
+                                                  <tr class="marketsect2tds">
+                                                      <td class="marketsect2tds">{{ record.shed_startdate }}</td>
+                                                      
+                                                  </tr>
+                                              </table>
+                                          </td>
+                                          <td colspan="1">
+                                              
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds"> {{ record.shed_duration_hours }}</td>
+                                                    
+                                                </tr>
+                                            </table>          
+                                          </td>
+                                          <td colspan="1">
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds">{{ record.shed_location }}</td>
+                                                </tr>
+                                            </table>
+                                          </td>
+                                          <td colspan="1">  
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds">${{ record.shed_hourly_rate }}</td>
+                                                    
+                                                </tr>
+                                            </table>
+                                          </td>
+                                          <td colspan="1">
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                  <td><p id="statusText-{{ record.id }}">{{ record.shed_status }}</p></td>
+                                                </tr>
+                                            </table>
+                                            </td>
+                                            <td colspan="1">
+                                                <table class="table custom-table2" style="margin-bottom: 0;">
+                                                  <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds">
+                                                      <div class="marketsect2tabledrop">
+                                                        <select class="marketsect2tabopt">
+                                                          <option value="Schedule">Schedule</option>
+                                                          <option value="Schedule">NA</option>
+                                                          <option value="Schedule">NA</option>
+                                                          <!-- Add more options as needed -->
+                                                        </select>
+                                                        <i class="fas fa-caret-down" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); pointer-events: none;"></i>
+                                                      </div>
+                                                      
+                                                      <!-- Add buttons below the dropdown -->
+                                                      <div class="button-container" style="margin-top: 15px; display: flex; gap: 5px;">
+                                                        <button class="Acpt_btn" data-record-id="{{ record.id }}">Accept</button>
+                                                        <button class="dec_btn" id="remove-btn-{{ record.id }}" data-idd-id="{{record.idd}}" data-record-id="{{ record.id }}" data-sender-id="{{ record.sender_id }}">Remove</button>
+
+                                                      </div>
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>      
+                                            </tr>
+                                            </table>
+                                        </div>
+                                        </td>
+                                        </tr>
+                          {% endfor %}
+                          {% else %}
+                          <tr>
+                            <td colspan="6" class="text-center" style="padding: 20px;">
+                              <p>There are no shifts matching your search criteria.</p>
+                              
+                            </td>
+                          </tr>
+                        {% endif %}
+                        <!-- Add more rows as needed -->
+                    </tbody>
+
+
+                    <tbody id="sentrequestdata" class="checkdisplay">
+                      {% if records2 %}
+                      {% for record in records2 %}
+                        <tr>
+                          <td colspan="6">
+                          <div style="padding: 8px; border-radius: 5px; border: 1px solid #F1F1FF; margin: 0 10px;">
+                            <table class="table custom-table2" style="margin-bottom: 0;">
+                              <tr class="marketsect2tds">
+                                        <td colspan="1">
+                                          
+                                              <table class="table custom-table2" style="margin-bottom: 0;">
+                                                  <tr class="marketsect2tds">
+                                                      <td class="marketsect2tds">{{ record.shed_startdate }}</td>
+                                                      
+                                                  </tr>
+                                              </table>
+                                          </td>
+                                          <td colspan="1">
+                                              
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds"> {{ record.shed_duration_hours }}</td>
+                                                    
+                                                </tr>
+                                            </table>          
+                                          </td>
+                                          <td colspan="1">
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds">{{ record.shed_location }}</td>
+                                                </tr>
+                                            </table>
+                                          </td>
+                                          <td colspan="1">  
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds">{{ record.shed_hourly_rate }}$</td>
+                                                    
+                                                </tr>
+                                            </table>
+                                          </td>
+                                          <td colspan="1">
+                                            <table class="table custom-table2" style="margin-bottom: 0;">
+                                                <tr class="marketsect2tds">
+                                                  <td><p id="statusText-{{ record.id }}">{{ record.shed_status }}</p></td>
+                                                </tr>
+                                            </table>
+                                            </td>
+                                            <td colspan="1">
+                                                <table class="table custom-table2" style="margin-bottom: 0;">
+                                                  <tr class="marketsect2tds">
+                                                    <td class="marketsect2tds">
+                                                      <div class="marketsect2tabledrop">
+                                                        <select class="marketsect2tabopt">
+                                                          <option value="Schedule">Schedule</option>
+                                                          <option value="Schedule">NA</option>
+                                                          <option value="Schedule">NA</option>
+                                                          <!-- Add more options as needed -->
+                                                        </select>
+                                                        <i class="fas fa-caret-down" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); pointer-events: none;"></i>
+                                                      </div>
+                                                      
+                                                      <!-- Add buttons below the dropdown -->
+                                                     
+                                                    </td>
+                                                  </tr>
+                                                </table>
+                                              </td>      
+                                            </tr>
+                                            </table>
+                                        </div>
+                                        </td>
+                                        </tr>
+                          {% endfor %}
+                          {% else %}
+                          <tr>
+                            <td colspan="6" class="text-center" style="padding: 20px;">
+                              <p>There are no shifts matching your search criteria.</p>
+                              
+                            </td>
+                          </tr>
+                        {% endif %}
+                        <!-- Add more rows as needed -->
+                    </tbody>
+                </table>
+            </div>
+          </div>
+    </section>
+  </div>
+</div>
+
+{% include "Dashboardtemplates/footer.html" %}

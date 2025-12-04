@@ -1,0 +1,153 @@
+.col-md-33 {
+    display: flex;
+    justify-content: space-between; /* Ensure spacing between buttons */
+    align-items: center; /* Align items in the center vertically */
+}
+
+.markplacesbtn,
+.markplacesbtn2 {
+    width: auto; /* Allow dynamic width based on content */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 7px;
+    height: 40px;
+
+}
+
+.markplacesbtn {
+    background-color: #3A21A0;
+    color: white;
+   
+}
+
+.markplacesbtn img {
+    width: 20px;
+    filter: brightness(0) invert(1); /* Turns image to white */
+}
+
+.markplacesbtn p {
+    margin: 0;
+    padding-left: 9px;
+}
+
+.markplacesbtn2 {
+    background-color: white;
+    color: #6C6E79;
+    margin-left: 4px;
+    border: 1px solid #E8E8F3;
+}
+
+.markplacesbtn2 img {
+    width: 20px;
+    filter: brightness(0); /* No color inversion for white background */
+}
+
+.markplacesbtn2 p {
+    margin: 0;
+    padding-left: 5px;
+}
+
+
+
+
+.table-responsive-page2 {
+    overflow-x: auto; /* Enables horizontal scrolling */
+    -webkit-overflow-scrolling: touch;
+}
+
+.custom-table2 {
+    background-color: white;
+    border-collapse: collapse;
+    width: 100%; /* Ensure the table takes full width */
+}
+
+.custom-table2 thead {
+    background: #EDEDF7;
+    height: 60px;
+}
+
+.custom-table2 th, .custom-table2 td {
+    border: none;
+    text-align: center;
+    white-space: nowrap; /* Prevents text wrapping */
+    
+}
+
+.marketsect2thead {
+    border-top-left-radius: 15px;
+}
+
+.marketsect2theadright {
+    border-top-right-radius: 15px;
+    min-width: 170px
+}
+
+
+
+.marketsect2tds{
+    width: 170px;
+    color: #6B7A99;
+
+}
+.selected-row { 
+    background-color: #e0f7fa; /* Light cyan color */
+ }
+.marketsect2tdspend{
+    background-color: #FFFAF2;
+    border: 1px solid #FFA500;
+    color: #FFA500  ;
+    border-radius: 10px;
+    padding:5px 10px ;
+    margin: 0;
+}
+
+.marketsect2tdspendpend{
+    background-color: #FFFAF2;
+    border: 1px solid #e65858;
+    color: #e65858 ;
+    border-radius: 10px;
+    padding:5px 10px ;
+    margin: 0;
+}
+
+.marketsect2tdspendappr{
+    background-color: #FFFAF2;
+    border: 1px solid #9852F8;
+    color: #9852F8 ;
+    border-radius: 10px;
+    padding:5px 10px ;
+    margin: 0;
+}
+
+.marketsect2tabledrop{
+    position: relative; 
+    border: 1px solid #F1F1FF; 
+    border-radius: 15px; 
+    overflow: hidden;
+}
+.marketsect2tabopt{
+    width: 100%;
+     padding: 5px; 
+     border: none; 
+     color: #6B7A99;
+     appearance: none;
+      -webkit-appearance: none;
+       -moz-appearance: none;
+}
+
+
+.job-description-box {
+    max-width: 230px; /* Fixed width */
+    max-height: 150px; /* Scrolls when content exceeds */
+    overflow-y: auto; /* Enables vertical scrolling */
+    overflow-x: hidden; /* Prevents horizontal scrolling */
+    background-color: #f9f9f9; /* Light background */
+    border: 1px solid #ccc; /* Gray border */
+    border-radius: 8px; /* Rounded corners */
+    padding: 4px; /* Space inside */
+    font-size: 14px;
+    word-wrap: break-word; /* Forces long words to break */
+    white-space: normal; /* Ensures text wraps */
+}

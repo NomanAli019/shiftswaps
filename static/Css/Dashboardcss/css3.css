@@ -1,0 +1,44 @@
+.sect1setcolorp{
+    color: #3A21A0;
+    cursor: pointer;
+    
+
+}
+.accept_btn{
+    background-color:#3A21A0;
+    color: white;
+    padding: 5px 10px; 
+    border: none; 
+    border-radius: 7px;
+}
+
+.Acpt_btn{
+    background-color:#3A21A0;
+    color: white;
+    padding: 5px 10px; 
+    border: none; 
+    border-radius: 7px;
+}
+
+.dec_btn{
+    padding: 5px 10px;
+    background-color: white; 
+    border: 1px solid #3A21A0;
+    color: #3A21A0; 
+   
+    border-radius: 7px;
+}
+
+
+.decline_btn{
+    padding: 5px 10px;
+    background-color: white; 
+    border: 1px solid #3A21A0;
+    color: #3A21A0; 
+   
+    border-radius: 7px;
+}
+
+.checkdisplay{
+    display:  none;
+}

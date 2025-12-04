@@ -1,0 +1,303 @@
+
+{% include "Admindashboardtemp/header.html" %}
+
+<main class="col-md-9 col-lg-10 ms-auto content ">
+<div class="container mt-4">
+    <!-- All Pages Heading -->
+    <div class="row">
+        <div class="col-md-3">
+        <h2 class="all-pages-heading">All Pages</h2>
+        </div>
+        <div class="col-md-6"></div>
+        <div class="col-md-3">
+            <div class="adminhome-card">
+                <img src="https://via.placeholder.com/50" alt="User Avatar">
+                <div class="text">
+                    <strong>Welcome, Admin</strong>
+                    <p>Last login time</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="sections-box">
+        <h2 class="home-heading">Subscriptions</h2>
+
+        <!-- Accordion Sections -->
+        <div class="accordion" id="subscriptionAccordion">
+            <!-- Free Subscriptions -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#freeSubscription" aria-expanded="true">
+                        Free Subscriptions
+                    </button>
+                </h2>
+                <div id="freeSubscription" class="accordion-collapse collapse show" data-bs-parent="#subscriptionAccordion">
+                    <div class="accordion-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Free</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Basic access to the website</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Price</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Basic shift access allowed:</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">View shift listing</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email notification</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Single-user account</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Mobile device compatibility</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="text-end">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Starter Subscriptions -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#starterSubscription">
+                        Starter Subscriptions
+                    </button>
+                </h2>
+                <div id="starterSubscription" class="accordion-collapse collapse" data-bs-parent="#subscriptionAccordion">
+                    <div class="accordion-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Starter</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Best for personal use</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Price</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Access up to 1-100 shifts</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Complete access to shift listing</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email notifications</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Single user accounts</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Mobile device compatibility</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="text-end">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Executive Subscriptions -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#executiveSection">
+                        Executive Subscriptions
+                    </button>
+                </h2>
+                <div id="executiveSection" class="accordion-collapse collapse" data-bs-parent="#subscriptionAccordion">
+                    <div class="accordion-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Executive</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Best for Executive use</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Price</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Access up to 101-200 shifts:</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Complete access to shift Listing</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email Notifications</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Single user accounts</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Mobile device compatibility</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="text-end">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business Subscriptions -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#businessSection">
+                        Business Subscriptions
+                    </button>
+                </h2>
+                <div id="businessSection" class="accordion-collapse collapse" data-bs-parent="#subscriptionAccordion">
+                    <div class="accordion-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Business</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Best for business use</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Price</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Access up to 201-300 shifts:</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Complete access to shift Listing</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email Notifications</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Single user accounts</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Mobile device compatibility</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="text-end">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Corporate Subscriptions -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#corporateSection">
+                        Corporate Subscriptions
+                    </button>
+                </h2>
+                <div id="corporateSection" class="accordion-collapse collapse" data-bs-parent="#subscriptionAccordion">
+                    <div class="accordion-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Corporate</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Best for Corporate use</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Price</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Access up to Unlimited shifts:</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Complete access to shift Listing</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email Notifications</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Single user accounts</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Mobile device compatibility</label>
+                                <input type="text" class="form-control" placeholder="Text">
+                            </div>
+                            <div class="text-end">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/src/main.js"></script>
+
+
+</main>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@coreui/coreui@4.2.0/dist/js/coreui.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<script>
+document.querySelector('.sidebar-toggle').addEventListener('click', function() {
+  document.querySelector('.sidebar').classList.toggle('show');
+});
+</script>
+
+
+{% include "Admindashboardtemp/footer.html" %}

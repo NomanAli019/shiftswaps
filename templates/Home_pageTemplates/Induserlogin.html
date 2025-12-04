@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='Css/HomeCss/css1.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='Css/HomeCss/css2.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='Css/HomeCss/css3.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='Css/HomeCss/css4.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='Css/HomeCss/css5.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='Css/HomeCss/indviuser.css') }}" />
+
+  <script src="{{url_for('static' , filename='Js/HomeJs/js1.js')}}"></script>
+  <script src="{{url_for('static' , filename='Js/HomeJs/reset.js')}}"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+
+    .gif-background-section {
+        margin: 0;
+        height: 100vh; /* Full height */
+        background: url("{{ url_for('static', filename='Images/HomeImages/Header.gif') }}") no-repeat center center; /* Set the GIF as background */
+        background-size: cover; /* Cover the entire section */
+        background-position: center; /* Center the background */
+    }
+    @media (max-width: 768px) {
+        .gif-background-section {
+            height: 130vh; /* Increased height for small screens */
+        }
+    }
+    
+</style>
+</head>
+<body>
+    <!-- <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand setnavbar" href="#">
+                <img src="{{url_for('static' , filename='Images/HomeImages/navlogo.png')}}" style="width:80px">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button> -->
+            <!-- <div class="collapse navbar-collapse justify-content-center" id="navbarScroll">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.path == '/' %} active {% else %} deactive_st {% endif %}" aria-current="page" href="{{ url_for('main_routes.home_page') }}">Home</a>   
+                    </li> -->
+                    <!-- <li class="nav-item">
+                        <a class="nav-link {% if request.path == '/abooutus/' %} active {% else %} deactive_st {% endif %}" href="{{url_for('main_routes.about_us')}}">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.path == '/subscription/' %} active {% else %} deactive_st {% endif %}" href="{{url_for('main_routes.subscrip_page')}}" >Subscription</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.path == '/contact/' %} active {% else %} deactive_st {% endif %}" href="{{url_for('main_routes.contact_page')}}">Contact Us</a>
+                    </li>
+     -->
+                    <!-- Resource Dropdown -->
+                    <!-- <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle {% if request.path == '/resource/' %} active {% else %} deactive_st {% endif %}" href="#" id="resourceDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Resource
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="resourceDropdown">
+                            <li><a class="dropdown-item" href="#">Customer Stories</a></li>
+                            <li><a class="dropdown-item" href="#">Resources Center</a></li>
+                            <li><a class="dropdown-item" href="#">Integrations</a></li> -->
+                            <!-- <li><a class="dropdown-item" href="#">About</a></li> -->
+                            <!-- <li><a class="dropdown-item" href="#">Blog</a></li>
+                            <li><a class="dropdown-item" href="#">Help Center</a></li>
+                            <li><a class="dropdown-item" href="#">Community</a></li>
+                            <li><a class="dropdown-item" href="#">Developers</a></li>
+                            <li><a class="dropdown-item" href="#">Contact Us</a></li>
+                        </ul>
+                    </li>
+                </ul> -->
+    
+                <!-- <button class="btn home-btn-login" onclick="window.location.href='{{ url_for('main_routes.login_page')}}'" type="button">Login</button>
+            </div>
+        </div>
+    </nav> -->
+    
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand setnavbar" href="{{ url_for('main_routes.home_page') }}">
+                <img src="{{url_for('static' , filename='Images/HomeImages/navlogo.png')}}" style="width:140px"  >
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarScroll">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.path == '/' %} active {% else %} deactive_st {% endif %}" aria-current="page" href="{{ url_for('main_routes.home_page') }}">Home</a>
+                    </li>
+                    
+                </ul>
+    
+                <button class="btn home-btn-login" onclick="window.location.href='{{ url_for('main_routes.login_page')}}'" type="button">Login</button>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <section class="contact_sec" style="margin-top:100px">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2>Sign Up</h2>
+                    <p>We’re here to help you explore how our product can enhance your staffing  agency’s operations. For more information or  to access a demo, reach out to us via the emails below or fill out the  contact form. We’ll get  back to you promptly to discuss how we can support your agency’s growth and success.</p>
+                    <div style="width:80%">
+                    <img src="{{ url_for('static', filename='Images/HomeImages/contactimg.png') }}" style="width:100%" />
+                        </div>
+                </div>
+                <div class="col-md-6">
+                    <p style="color: #FFFFFF">
+                        Would you like to contact us? Fill out this form and one of our representatives will reach out to you.
+                    </p>
+                    <form id="userForm" method="POST" action="/indsubmit">
+                        <div class="row g-4 mt-3">
+                            <div class="col-md-6">
+                                <input type="text" name="first_name" class="form-control" placeholder="First Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="last_name" class="form-control" placeholder="Last Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" name="email" class="form-control" placeholder="Email" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="tel" name="phone_number" class="form-control" placeholder="Phone Number" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="street_address" class="form-control" placeholder="Street Address" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="city_name" class="form-control" placeholder="City" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="state_name" class="form-control" placeholder="State" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="zipcode" class="form-control" placeholder="Zip Code" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="password" name="password" class="form-control" placeholder="Password" required>
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <button type="submit" class="contact_btn">Get Access</button>
+                        </div>
+                    </form>
+                    
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <script src="{{ url_for('static', filename='Js/HomeJs/induser.js') }}"></script>
+
+    
+
+
+
+
+<script>
+
+   
+    
+
+    function showHealthCareModal() {
+      // Create the modal HTML dynamically
+      const modalHtml = `
+        <div id="healthcare-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+            <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+                <div style="text-align: right;">
+                    <button onclick="closeHealthCareModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+                </div>
+                <h2>Health Care</h2>
+                <p>A healthcare shift scheduler is a tool that helps manage the work schedules of medical staff, such as doctors and nurses. Shift schedulers can help you create and manage schedules, track time, and coordinate your team. Our healthcare overtime optimization software helps you to make the most of your healthcare bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+                <img src="{{ url_for('static', filename='Images/HomeImages/mod1.png') }}" style="width:50%;height:50%" alt="Health Care Image" />
+                <br><br>
+                <button type="button" onclick="closeHealthCareModal()" class="btn btn-secondary">Close</button>
+                <br><br>
+                <a href="https://shift-ally.com/signup/" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+      `;
+    
+      // Append the modal to the body
+      const modalElement = document.createElement('div');
+      modalElement.innerHTML = modalHtml;
+      document.body.appendChild(modalElement);
+    }
+    
+    function closeHealthCareModal() {
+      // Remove the modal from the body
+      const modalElement = document.getElementById('healthcare-modal');
+      if (modalElement) {
+        modalElement.remove();
+      }
+    }
+    
+    
+    function showTransportationModal() {
+      // Create the modal HTML dynamically
+      const modalHtml = `
+        <div id="transportation-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+            <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+                <div style="text-align: right;">
+                    <button onclick="closeTransportationModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+                </div>
+                <h2>Transportation</h2>
+                <p>Transportation shift scheduling software helps businesses manage employee schedules and time off, track hours worked, and communicate with employees. Our transportation overtime optimization software helps you to make the most of your transportation bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+                <img src="{{ url_for('static', filename='Images/HomeImages/mod2.png') }}" style="width:50%;height:50%" alt="Transportation Image" />
+                <br><br>
+                <button type="button" onclick="closeTransportationModal()" class="btn btn-secondary">Close</button>
+                <br><br>
+                <a href="https://shift-ally.com/signup/" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+      `;
+    
+      // Append the modal to the body
+      const modalElement = document.createElement('div');
+      modalElement.innerHTML = modalHtml;
+      document.body.appendChild(modalElement);
+    }
+    
+    function closeTransportationModal() {
+      // Remove the modal from the body
+      const modalElement = document.getElementById('transportation-modal');
+      if (modalElement) {
+        modalElement.remove();
+      }
+    }
+    
+    
+    function showRetailModal() {
+      // Create the modal HTML dynamically
+      const modalHtml = `
+        <div id="retail-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+            <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+                <div style="text-align: right;">
+                    <button onclick="closeRetailModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+                </div>
+                <h2>Retail</h2>
+                <p>A retail shifts scheduler creates weekly schedules for employees working in a retail store. The schedule outlines when employees start and end their shifts, as well as any breaks or rotations. Our retail overtime optimization software helps you to make the most of your retail bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+                <img src="{{ url_for('static', filename='Images/HomeImages/mod3.png') }}" style="width:50%;height:50%" alt="Retail Image" />
+                <br><br>
+                <button type="button" onclick="closeRetailModal()" class="btn btn-secondary">Close</button>
+                <br><br>
+                <a href="https://shift-ally.com/signup/" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+      `;
+    
+      // Append the modal to the body
+      const modalElement = document.createElement('div');
+      modalElement.innerHTML = modalHtml;
+      document.body.appendChild(modalElement);
+    }
+    
+    function closeRetailModal() {
+      // Remove the modal from the body
+      const modalElement = document.getElementById('retail-modal');
+      if (modalElement) {
+        modalElement.remove();
+      }
+    }
+    
+    
+    function showHospitalityModal() {
+      // Create the modal HTML dynamically
+      const modalHtml = `
+        <div id="hospitality-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+            <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+                <div style="text-align: right;">
+                    <button onclick="closeHospitalityModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+                </div>
+                <h2>Hospitality</h2>
+                <p>A hospitality shifts scheduler is a tool that helps you organize employee work schedules in the hospitality industry. It can help you assign employees to shifts, track time, and communicate with employees. Our hospitality overtime optimization software helps you to make the most of your hospitality bottom line goals by diverting excess hours to other operatives at the normal base costs.</p>
+                <img src="{{ url_for('static', filename='Images/HomeImages/mod4.png') }}" style="width:50%;height:50%" alt="Hospitality Image" />
+                <br><br>
+                <button type="button" onclick="closeHospitalityModal()" class="btn btn-secondary">Close</button>
+                <br><br>
+                <a href="https://shift-ally.com/signup/" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+      `;
+    
+      // Append the modal to the body
+      const modalElement = document.createElement('div');
+      modalElement.innerHTML = modalHtml;
+      document.body.appendChild(modalElement);
+    }
+    
+    function closeHospitalityModal() {
+      // Remove the modal from the body
+      const modalElement = document.getElementById('hospitality-modal');
+      if (modalElement) {
+        modalElement.remove();
+      }
+    }
+    
+    
+    function showManufacturingModal() {
+      // Create the modal HTML dynamically
+      const modalHtml = `
+        <div id="manufacturing-modal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+            <div style="background: #fff; padding: 20px; border-radius: 8px; text-align: center; width: 400px;">
+                <div style="text-align: right;">
+                    <button onclick="closeModal()" style="background: none; border: none; font-size: 18px;">&times;</button>
+                </div>
+                <h2>Manufacturing</h2>
+                <p>A manufacturing workers shifts scheduler assigns work times to employees to ensure that production demands are met. This process also involves determining overtime and scheduling policies. Our manufacturing overtime optimization software helps you to make the most of your manufacturing bottom line goals by diverting excess hours to other operatives at the normal base costs</p>
+                <img src="{{ url_for('static', filename='Images/HomeImages/mod5.png') }}" style="width:50%;height:50%" alt="Manufacturing Image" />
+                <br><br>
+                <button type="button" onclick="closeModal()" class="btn btn-secondary">Close</button>
+                <br><br>
+                <a href="https://shift-ally.com/signup/" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+              `;
+            
+              // Append the modal to the body
+              const modalElement = document.createElement('div');
+              modalElement.innerHTML = modalHtml;
+              document.body.appendChild(modalElement);
+            }
+            
+            function closeModal() {
+              // Remove the modal from the body
+              const modalElement = document.getElementById('manufacturing-modal');
+              if (modalElement) {
+                modalElement.remove();
+              }
+            }
+    
+        const dropdownItems = document.querySelectorAll('.dropdown-item');
+      
+        dropdownItems.forEach(item => {
+            item.addEventListener('click', function(event) {
+                // Get the selected text
+                const selectedValue = event.target.textContent;
+                
+               
+                console.log("Selected Staffing Agency:", selectedValue);
+                
+                if (selectedValue === "Health Care") {
+                    // Show the modal for Health Care
+                    showHealthCareModal();
+                }
+                else if (selectedValue === "Transportation") {
+                    // Show the modal for Health Care
+                    showTransportationModal();
+                }
+                else if (selectedValue === "Retail") {
+                    // Show the modal for Health Care
+                    showRetailModal();
+                }
+                else if (selectedValue === "Hospitality") {
+                    // Show the modal for Health Care
+                    showHospitalityModal();
+                }
+                else if (selectedValue === "Manufacturing") {
+                    // Show the modal for Health Care
+                    // const healthCareModal = new bootstrap.Modal(document.getElementById('healthCareModal5'));
+                    // healthCareModal.show();
+                    showManufacturingModal();
+                }
+            });
+        });
+        
+         
+    
+    
+    </script>
+    
+    
+    
+    {% include "Home_pageTemplates/chatbot_widget.html" %}
+    {% include "Home_pageTemplates/footer.html" %}
+    
+    

@@ -1,0 +1,129 @@
+<footer class="home-footer">
+  <div class="container">
+      <div class="row pt-5 g-3">
+          <div class="col-md-2">
+              <h2 class="home-footerh2"> ShiftSwap </h2>
+          </div>
+          <div class="col-md-7">
+          </div>
+          <div class="col-md-3 buttons_align">
+              <button class=" home-footer-btn1 margin_right" onclick="window.location.href='/privacy'">Privacy Policy  </button>
+              <button class=" home-footer-btn1" onclick="window.location.href='/terms'" >Term & Conditions  </button>
+          </div>
+          
+      </div>
+      <div class="row mt-5 pt-5 g-3" style="padding-bottom:40px">
+          <div class="col-md-3">
+              <div class="location-container">
+                  <div class="icon-circle">
+                      <img src="{{url_for('static', filename='Images/HomeImages/pin.png')}}" class="homefooterimgs" />
+                  </div>
+                  <p class="location-text m-0">San Francisco, California</p>
+              </div>
+          </div>
+          <div class="col-md-1"></div>
+          <div class="col-md-3 ">
+              <div class="location-container">
+                  <div class="icon-circle">
+                      <img src="{{url_for('static', filename='Images/HomeImages/email.png')}}" class="homefooterimgs" />
+                  </div>
+                  <p class="location-text m-0">help@shiftswap.com</p>
+              </div>
+          </div>
+          <div class="col-md-2"></div>
+  
+          <div class="col-md-3">
+              <div class="location-container">
+                  <div class="icon-circle">
+                      <img src="{{url_for('static', filename='Images/HomeImages/phone.png')}}" class="homefooterimgs" />
+                  </div>
+                  <p class="location-text m-0"></p>
+              </div>
+          </div>
+      </div>
+      <!--<div class="row sub_footer mt-3" >-->
+      <!--    <div class="col-md-6"></div>-->
+      <!--    <div class="col-md-6 footer_navbar">-->
+      <!--        <ul>-->
+      <!--            <li>-->
+      <!--                <a href="#">Home</a>-->
+  
+      <!--            </li>-->
+  
+      <!--            <li><a href="#">About Us</a></li>-->
+  
+      <!--            <li><a href="#">Subcription</a></li>-->
+      <!--            <li><a href="#">Contact Us</a></li>-->
+      <!--        </ul>-->
+      <!--    </div>-->
+      <!--</div>-->
+  </div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+  <script>
+      // Drag support for both mouse and touch
+      const carousel = document.getElementById('testimonialCarousel');
+      let startX = 0;
+  
+      // Add event listeners for touch and mouse events
+      carousel.addEventListener('touchstart', handleTouchStart, { passive: true });
+      carousel.addEventListener('mousedown', handleMouseDown);
+  
+      function handleTouchStart(e) {
+        startX = e.touches[0].clientX;
+      }
+  
+      function handleMouseDown(e) {
+        startX = e.clientX;
+        carousel.addEventListener('mousemove', handleMouseMove);
+        carousel.addEventListener('mouseup', handleMouseUp);
+      }
+  
+      function handleTouchMove(e) {
+        const diff = startX - e.touches[0].clientX;
+        if (diff > 50) {
+          $(carousel).carousel('next');
+        } else if (diff < -50) {
+          $(carousel).carousel('prev');
+        }
+      }
+  
+      function handleMouseMove(e) {
+        const diff = startX - e.clientX;
+        if (diff > 50) {
+          $(carousel).carousel('next');
+          handleMouseUp(); // Clean up after slide change
+        } else if (diff < -50) {
+          $(carousel).carousel('prev');
+          handleMouseUp();
+        }
+      }
+  
+      function handleMouseUp() {
+        carousel.removeEventListener('mousemove', handleMouseMove);
+        carousel.removeEventListener('mouseup', handleMouseUp);
+      }
+  
+      carousel.addEventListener('touchmove', handleTouchMove, { passive: true });
+    </script>
+  <script>
+      $(function () {
+    $('[data-toggle="tooltip"]').tooltip()
+  })
+  </script>
+  <script>
+      function changeColor(e)
+      {
+      var color =e.value;
+      e.style.color = color;
+      }
+  </script>
+  
+  </body>
+  
+  </html>

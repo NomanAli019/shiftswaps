@@ -1,0 +1,52 @@
+{% include "Home_pageTemplates/header.html" %}
+
+<section>
+    <div class="container " style="height:110vh;">
+        <div class="row pt-5">
+            <div class="col-md-6 loginsect1col">
+                <div>
+                    <h3>ShiftSwap</h3>
+                </div>
+                <div>
+                    <p>Welcome Back</p>
+                </div>
+                <div>
+                    <p class="loginsect1p">Sign in with your email and password</p>
+                </div>
+                <form method="POST" action="/login_check" id="loginForm"> 
+                    <div class="form-group">
+                         <input type="email" name="emaillogin" class="form-control custom-input" placeholder="Email" id="emaillogin">
+                         </div> 
+                    <div class="form-group">
+                         <input type="password" name="passwordlogin" class="form-control custom-input" placeholder="Password" id="passwordlogin">
+                    </div> 
+                    <div class="d-flex justify-content-between"> 
+                        <a href="{{ url_for('main_routes.reset_page') }}" class="forgot-password">Forget Password?</a>
+                     </div> 
+                     <button type="submit" class="btn btn-primary login-btn" id="loginButton">Login</button> 
+                    </form>
+                <p class="text-center mt-2">
+                    Don’t have an account? <a href="{{url_for('main_routes.sign_up_page')}}" class="signup-link">Signup</a>
+                </p>
+            </div>
+            <div class="col-md-6 loginsect1co2">
+                <div class="">
+                    <img src="{{url_for ('static' , filename='Images/HomeImages/login.png')}}"  >  
+                </div>
+            </div>
+        </div>
+    </div>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      
+                <script>
+                     alert("Incorrect email or password");
+                </script>
+    
+    {% endif %}
+    {% endwith %}
+
+
+</section>
+{% include "Home_pageTemplates/chatbot_widget.html" %}
+{% include "Home_pageTemplates/footer.html" %}

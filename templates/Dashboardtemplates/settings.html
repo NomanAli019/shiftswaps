@@ -1,0 +1,144 @@
+{% include "Dashboardtemplates/header.html" %}
+<div class="main-content" style="flex-grow: 1; padding: 20px;">
+    <!-- Your main content goes here -->
+
+<section class="container-fluid">
+    <div class="container">
+        <div class="row sect1row1" style="margin-top:40px">
+            <div class="col-md-3">
+                <p class="sect1row1p1">User Profile</p>
+            </div>
+            <div class="col-md-7">
+            </div>
+            <div class="col-md-2">
+            </div>
+        </div>
+    </div>
+
+    <div class="container dashsetting_sect1">
+        <div class="row" style="padding-top:25px">
+            <div class="col-md-2 user-info2">
+               <img src="{{ url_for('static', filename='Images/DashboardImages/profile.PNG') }}"  alt="User">
+               <p >{{user_data.first_name}}</p>
+            </div>
+            <div class="col-md-10">
+            </div>
+        </div>
+        <div class="row" style="padding-top:25px">
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Name </p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <p>{{user_data.first_name}}</p>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Company Name</p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <p>{{user_data.company}}</p>
+                </div>
+            </div>
+        </div>
+        <div class="row" style="padding-top:25px">
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Address </p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <p>{{user_data.street_address}}</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row sect1row1" style="margin-top:40px">
+            <div class="col-md-3">
+                <p class="sect1row1p1">Credentials</p>
+            </div>
+            <div class="col-md-7">
+            </div>
+            <div class="col-md-2">
+            </div>
+        </div>
+    </div>
+    <div class="container dashsetting_sect2">
+        <div class="row" style="padding-top:25px">
+            
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">State of Registration</p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <input type="text" id="stateInputf" class="form-control" placeholder="Enter state" />
+                    <button class="btn btn-primary mt-2" style="border-radius: 10px;" onclick="updateState()">Update</button>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Zip Code</p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <input type="text" id="statezip" class="form-control" placeholder="Enter state" />
+                    <button class="btn btn-primary mt-2" style="border-radius: 10px;" onclick="updatezip()">Update</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row sect1row1" style="margin-top:40px">
+            <div class="col-md-3">
+                <p class="sect1row1p1">Contact Information</p>
+            </div>
+            <div class="col-md-7">
+            </div>
+            <div class="col-md-2">
+            </div>
+        </div>
+    </div>
+    <div class="container dashsetting_sect3">
+        <div class="row" style="padding-top:25px">
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Email </p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <p>{{user_data.email}}</p>
+                </div>
+            </div>
+           
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Phone</p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <p>{{user_data.phone_number}}</p>
+                </div>
+            </div>
+        </div>
+        <div class="row" style="padding-top:25px">
+            <div class="col-md-6">
+                <div>
+                    <p class="dashsetting_sect2p">Password</p>
+                </div>
+                <div class="dashsetting_sect2div">
+                    <input type="text" id="updatepass" class="form-control" placeholder="Enter state" />
+                    <button class="btn btn-primary mt-2" style="border-radius: 10px;" onclick="updatepass()">Update</button>
+                </div>
+            </div>
+            <div class="col-md-6">
+            </div>
+        </div>
+    </div>
+
+    </section>
+  </div>
+</div>
+
+{% include "Dashboardtemplates/footer.html" %}
